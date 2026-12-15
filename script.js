@@ -23,13 +23,13 @@ if (requestForm) {
 
     const formData = new FormData(requestForm);
     const contact = String(formData.get("contact") || "").trim();
-    const payload = new URLSearchParams();
+    const payload = {};
     for (const [key, value] of formData.entries()) {
-      if (typeof value === "string" && key !== "contact") payload.append(key, value);
+      if (typeof value === "string" && key !== "contact") payload[key] = value;
     }
-    payload.set("name", String(formData.get("name") || "").trim());
-    payload.set("contact", contact);
-    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) payload.set("_replyto", contact);
+    payload.name = String(formData.get("name") || "").trim();
+    payload.contact = contact;
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) payload._replyto = contact;
 
     result.hidden = true;
     emailFallback.hidden = true;
@@ -39,8 +39,11 @@ if (requestForm) {
     try {
       const response = await fetch("https://formsubmit.co/ajax/handy.help.small.jobs@gmail.com", {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: payload,
+        headers: {
+          Accept: "application/json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(payload),
       });
       const responseData = await response.json().catch(() => ({}));
       const accepted = response.ok && (responseData.success === true || responseData.success === "true");
