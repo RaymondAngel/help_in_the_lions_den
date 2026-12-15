@@ -168,6 +168,7 @@ h1, h2, h3, p { margin-top: 0; }
 .footer-brand .brand-name strong { font-size: 11px; }
 .footer-right { display: flex; flex-direction: column; align-items: end; gap: 6px; color: #899187; font-size: 8px; }
 .footer-right span:first-child { color: #6c796d; font-size: 7px; font-weight: 700; letter-spacing: 1.2px; }
+.footer-disclaimer { max-width: 390px; color: #778277; font-size: 8px; line-height: 1.5; letter-spacing: 0; text-align: right; }
 
 @media (min-width: 1440px) {
   .hero { padding-right: max(7.1%, calc((100% - 1220px)/2)); padding-left: max(7.1%, calc((100% - 1220px)/2)); }
@@ -255,6 +256,8 @@ h1, h2, h3, p { margin-top: 0; }
   .site-footer { padding: 22px 23px; flex-wrap: wrap; gap: 13px; }
   .site-footer > p { order: 3; width: 100%; margin-top: 3px; }
   .footer-right { font-size: 7px; }
+  .footer-right { width: 100%; align-items: flex-start; }
+  .footer-disclaimer { max-width: 100%; text-align: left; font-size: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
