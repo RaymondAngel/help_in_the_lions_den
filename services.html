@@ -105,7 +105,7 @@
       <div class="request-copy">
         <p class="eyebrow">READY WHEN YOU ARE</p>
         <h2>Let's start with<br><span class="serif-accent">what needs fixing.</span></h2>
-        <p>Jot down the basics to prepare a project note for our technician. Expect clear communication, a confirmed scope and estimate, and considerate care for your home from start to finish.</p>
+        <p>Send your name, preferred contact, selected service, timing, and project details to handy.help.small.jobs@gmail.com. FormSubmit relays the inquiry and retains submissions for 30 days. The first submission triggers a one-time activation email to this inbox.</p>
       </div>
       <form class="request-form" id="request-form">
         <label for="request-name">Your name</label>
@@ -134,12 +134,15 @@
           <option>I'm just exploring my options</option>
         </select>
         <label for="request-details">A few details</label>
-        <textarea id="request-details" name="details" rows="3" required placeholder="What needs doing? Anything our technician should know?"></textarea>
-        <button class="button button-dark request-submit" type="submit">Prepare my project note <span aria-hidden="true">↗</span></button>
-        <div class="request-result" id="request-result" aria-live="polite" hidden>
-          <p>Your note is ready. Copy it, then send it using your preferred contact method.</p>
-          <pre id="request-preview"></pre>
-          <button class="text-link copy-button" id="copy-request" type="button">Copy project note <span aria-hidden="true">▣</span></button>
+        <textarea id="request-details" name="details" rows="3" required placeholder="What needs doing? Anything we should know?"></textarea>
+        <div class="form-honeypot" aria-hidden="true"><label for="request-company">Leave this field empty</label><input id="request-company" name="_honey" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New project inquiry - Help in the Lion's Den">
+        <input type="hidden" name="_template" value="table">
+        <button class="button button-dark request-submit" type="submit">Send project inquiry <span aria-hidden="true">↗</span></button>
+        <div class="request-result" id="request-result" role="status" aria-live="polite" hidden>
+          <p id="request-status"></p>
+          <p id="request-email-fallback" hidden>Or email us at <a href="mailto:handy.help.small.jobs@gmail.com">handy.help.small.jobs@gmail.com</a>.</p>
         </div>
       </form>
     </section>
@@ -150,7 +153,7 @@
       <img class="brand-mark" src="assets/lions-den-logo.svg" alt="">
       <span class="brand-name">HELP IN THE<br><strong>LION'S DEN</strong></span>
     </a>
-    <p>Skilled small-job help, thoughtful service, and care for your home.</p>
+    <p>Contact <a href="mailto:handy.help.small.jobs@gmail.com">handy.help.small.jobs@gmail.com</a> for thoughtful small-job help.</p>
     <div class="footer-right"><span>SMALL JOBS, DONE RIGHT.</span><span class="footer-disclaimer">Help in the Lion's Den is not a licensed contractor. We specialize in small jobs with project estimates of $1,000 or less.</span><span>© <span data-year></span> Help in the Lion's Den</span></div>
   </footer>
 </body>

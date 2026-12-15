@@ -151,6 +151,7 @@ h1, h2, h3, p { margin-top: 0; }
 .request-copy .request-honesty { padding-left: 12px; border-left: 2px solid #d5ad68; color: #828a80; font-size: 10px; }
 .request-form { display: grid; grid-template-columns: 1fr; gap: 9px; }
 .request-form label { margin-top: 7px; color: #45594d; font-size: 10px; font-weight: 700; }
+.form-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .request-form input, .request-form textarea, .request-form select { width: 100%; min-height: 44px; padding: 12px 13px; border: 1px solid #e4e5dc; border-radius: 2px; background: #fcfbf7; color: var(--ink); font-size: 11px; }
 .request-form textarea { min-height: 91px; resize: vertical; }
 .request-form input::placeholder, .request-form textarea::placeholder { color: #a3a99f; }
@@ -160,6 +161,7 @@ h1, h2, h3, p { margin-top: 0; }
 .request-result > p { margin-bottom: 10px; color: #617267; font-size: 10px; line-height: 1.7; }
 .request-result pre { max-height: 180px; overflow: auto; margin: 0 0 8px; padding: 12px; background: white; color: #45594d; font: 10px/1.65 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; }
 .copy-button { border: 0; background: transparent; cursor: pointer; }
+.request-result a, .site-footer > p a { color: var(--forest); text-decoration: underline; text-underline-offset: 2px; }
 
 .site-footer { min-height: 105px; padding: 22px 7.1%; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); background: #faf9f4; }
 .site-footer > p { margin: 0; color: #8a9389; font-size: 10px; }
