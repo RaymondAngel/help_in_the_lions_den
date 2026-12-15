@@ -72,6 +72,11 @@ h1, h2, h3, p { margin-top: 0; }
 .trust-strip > span { color: #b48a50; font: 700 9px var(--display); letter-spacing: 1.1px; }
 .trust-strip strong { margin-left: 8px; color: #58685d; font: 600 11px var(--sans); letter-spacing: 0; }
 .section-wrap { padding-right: 12.5%; padding-left: 12.5%; }
+.service-area { padding-top: 67px; padding-bottom: 70px; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 9%; border-bottom: 1px solid var(--line); background: #f6f4ec; }
+.service-area-copy h2 { max-width: 550px; margin: 0 0 14px; color: var(--forest); font: 800 clamp(30px, 3.2vw, 41px)/1.15 var(--display); letter-spacing: -1.8px; }
+.service-area-copy > p:not(.eyebrow) { max-width: 520px; margin: 0 0 14px; color: #69766c; font-size: 12px; line-height: 1.85; }
+.service-area-list { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; list-style: none; }
+.service-area-list li { padding: 13px 14px; border: 1px solid #e4e2d8; background: var(--paper); color: var(--forest); font: 600 11px var(--display); }
 .about { min-height: 555px; padding-top: 110px; padding-bottom: 108px; display: grid; grid-template-columns: .95fr 1fr; align-items: center; gap: 12%; }
 .about-art { position: relative; height: 330px; background: #efe7d8; overflow: hidden; }
 .about-shape { position: absolute; width: 225px; height: 250px; left: 25%; bottom: -15px; border: 1px solid rgba(24,61,50,.58); border-radius: 110px 110px 0 0; }
@@ -178,6 +183,7 @@ h1, h2, h3, p { margin-top: 0; }
   .process-band { padding-right: 7%; padding-left: 7%; gap: 18px; }
   .promise-band { padding-right: 7%; padding-left: 7%; }
   .about { gap: 8%; }
+  .service-area { gap: 6%; }
   .request-section { gap: 8%; }
   .service-card { padding-right: 17px; padding-left: 17px; }
 }
@@ -207,6 +213,10 @@ h1, h2, h3, p { margin-top: 0; }
   .trust-strip > span { font-size: 8px; }
   .trust-strip strong { margin-left: 4px; font-size: 9px; }
   .section-wrap { padding-right: 23px; padding-left: 23px; }
+  .service-area { padding-top: 49px; padding-bottom: 52px; grid-template-columns: 1fr; gap: 24px; }
+  .service-area-copy h2 { font-size: 30px; }
+  .service-area-list { gap: 7px; }
+  .service-area-list li { padding: 12px 10px; font-size: 10px; }
   .about { padding-top: 66px; padding-bottom: 69px; grid-template-columns: 1fr; gap: 35px; }
   .about-art { height: 300px; }
   .about-copy h2, .request-copy h2 { font-size: 36px; }
