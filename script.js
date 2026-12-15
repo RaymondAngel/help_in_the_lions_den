@@ -12,7 +12,7 @@ if (requestForm) {
   const currentUrl = new URL(window.location.href);
   if (currentUrl.searchParams.get("sent") === "1") {
     result.hidden = false;
-    status.textContent = "Your inquiry was accepted by FormSubmit. If this is the first submission, check handy.help.small.jobs@gmail.com for its activation email; FormSubmit delivers inquiries after you confirm.";
+    status.textContent = "Your inquiry has been successfully submitted. If you have any further questions or inquiries, email the administrator at handy.help.small.jobs@gmail.com.";
     currentUrl.searchParams.delete("sent");
     window.history.replaceState(null, "", `${currentUrl.pathname}${currentUrl.search}#request`);
   }
